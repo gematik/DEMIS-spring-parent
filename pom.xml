@@ -14,7 +14,7 @@
 
   <groupId>de.gematik.demis</groupId>
   <artifactId>spring-parent</artifactId>
-  <version>4.1.20</version>
+  <version>4.1.21</version>
   <packaging>pom</packaging>
   <name>spring-parent</name>
   <description>This project serves as a parent POM for other demis spring boot based projects. It provides common dependency management and build plugin configurations for child projects.</description>
@@ -35,7 +35,7 @@
     <maven.compiler.target>${java.version}</maven.compiler.target>
     <logback.logstash.version>9.0</logback.logstash.version>
     <asm.version>9.11.1</asm.version>
-    <nimbus-jose.version>10.10</nimbus-jose.version>
+    <nimbus-jose.version>10.11</nimbus-jose.version>
     <spring-cloud.version>2025.1.5</spring-cloud.version>
     <!--plugins-->
     <enforcer.plugin.version>3.7.0</enforcer.plugin.version>
@@ -46,7 +46,7 @@
     <version.maven.javadoc>3.12.0</version.maven.javadoc>
     <cyclonedx.maven.plugin.version>2.9.3</cyclonedx.maven.plugin.version>
     <!--DEMIS libraries-->
-    <service-base.version>3.2.1</service-base.version>
+    <service-base.version>3.2.3</service-base.version>
     <notification.builder.version>9.5.0</notification.builder.version>
     <fhir.parser.version>2.8.1</fhir.parser.version>
     <!-- HAPI FHIR Framework -->
@@ -55,8 +55,8 @@
     <hl7.version>6.9.12</hl7.version>
     <!--SpringDoc OpenApi  -->
     <springdoc.version>3.2.1</springdoc.version>
-    <swagger-ui.version>5.35.1</swagger-ui.version>
-    <openapi-generator-maven-plugin.version>7.27.0</openapi-generator-maven-plugin.version>
+    <swagger-ui.version>5.36.0</swagger-ui.version>
+    <openapi-generator-maven-plugin.version>7.28.0</openapi-generator-maven-plugin.version>
     <openapi-generator.inputSpec>target/spec/api-spec.yaml</openapi-generator.inputSpec>
     <openapi-generator.generatorName>markdown</openapi-generator.generatorName>
     <openapi-generator.outputDir>docs/api</openapi-generator.outputDir>
@@ -189,7 +189,7 @@
       <dependency>
         <groupId>org.eclipse.jetty.ee10</groupId>
         <artifactId>jetty-ee10-bom</artifactId>
-        <version>12.1.15</version>
+        <version>12.1.16</version>
         <type>pom</type>
         <scope>import</scope>
       </dependency>
