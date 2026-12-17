@@ -14,7 +14,7 @@
 
   <groupId>de.gematik.demis</groupId>
   <artifactId>spring-parent</artifactId>
-  <version>4.1.22</version>
+  <version>4.1.23</version>
   <packaging>pom</packaging>
   <name>spring-parent</name>
   <description>This project serves as a parent POM for other demis spring boot based projects. It provides common dependency management and build plugin configurations for child projects.</description>
@@ -73,10 +73,6 @@
     <jackson-2-bom.version>2.23.1</jackson-2-bom.version>
     <jackson-bom.version>3.3.1</jackson-bom.version>
     <wiremock-integrations.spring-boot.version>4.4.3</wiremock-integrations.spring-boot.version>
-    <netty.version>4.2.16.Final</netty.version>
-    <httpcore5.version>5.4.3</httpcore5.version>
-    <tomcat.version>11.0.25</tomcat.version>
-    <okio.version>3.18.2</okio.version>
     <guava.version>33.8.0-jre</guava.version>
   </properties>
 
@@ -153,13 +149,6 @@
         <groupId>org.postgresql</groupId>
         <artifactId>postgresql</artifactId>
         <version>42.7.15</version>
-      </dependency>
-      <!-- hapi-fhir pins okio-jvm to 3.9.1, which lacks okio.Socket required by okhttp-jvm 5.x
-          (pulled in via opentelemetry-exporter-sender-okhttp); without it OTLP span export fails -->
-      <dependency>
-        <groupId>com.squareup.okio</groupId>
-        <artifactId>okio-jvm</artifactId>
-        <version>${okio.version}</version>
       </dependency>
       <!-- Although we inherit from Spring-Parent, we have to list the dependency here again
           otherwise the spring versions will be overwritten by hapi fhir -->
