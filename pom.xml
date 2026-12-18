@@ -8,13 +8,13 @@
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
     <!-- Important: change version also in dependencyManagement -->
-    <version>4.1.3</version>
+    <version>4.2.0</version>
     <relativePath />
   </parent>
 
   <groupId>de.gematik.demis</groupId>
   <artifactId>spring-parent</artifactId>
-  <version>4.1.23</version>
+  <version>4.2.0</version>
   <packaging>pom</packaging>
   <name>spring-parent</name>
   <description>This project serves as a parent POM for other demis spring boot based projects. It provides common dependency management and build plugin configurations for child projects.</description>
@@ -36,7 +36,7 @@
     <logback.logstash.version>9.0</logback.logstash.version>
     <asm.version>9.11.1</asm.version>
     <nimbus-jose.version>10.11.1</nimbus-jose.version>
-    <spring-cloud.version>2025.1.5</spring-cloud.version>
+    <spring-cloud.version>2026.0.0</spring-cloud.version>
     <!--plugins-->
     <enforcer.plugin.version>3.7.0</enforcer.plugin.version>
     <jacoco.plugin.version>0.8.16</jacoco.plugin.version>
@@ -63,7 +63,7 @@
     <!-- Fix CVEs -->
     <!-- Needs to be removed if new spring-version/hapi-version is applied to check if a new version is there -->
     <central-publishing-maven-plugin.version>0.12.0</central-publishing-maven-plugin.version>
-    <errorprone.version>2.53.0</errorprone.version>
+    <errorprone.version>2.54.0</errorprone.version>
     <commons.io.version>2.22.0</commons.io.version>
     <commons.fileupload.version>1.6.0</commons.fileupload.version>
     <commons.lang3.version>3.22.0</commons.lang3.version>
@@ -156,7 +156,7 @@
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-dependencies</artifactId>
         <!-- must match the parent pom version -->
-        <version>4.1.3</version>
+        <version>4.2.0</version>
         <type>pom</type>
         <scope>import</scope>
       </dependency>
